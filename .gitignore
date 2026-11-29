@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Secret environment files
+.env
+.env.*
+!.env.example
+
+# Build output
+frontend/dist/
+*.log
